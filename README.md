@@ -14,7 +14,8 @@ Pattern-based linters (SwiftLint and friends) check each file against a rule cat
 
 | Skill | What it does |
 |-------|--------------|
-| [**radar-suite**](https://github.com/Terryc21/radar-suite) `v2.1.1` ⭐17 | Six audit skills for iOS/Swift apps: SwiftData/Core Data models, navigation reachability, backup/restore round-trips, time-bomb code that breaks on aged data, and visual quality — plus a capstone that grades the codebase ship/no-ship. Every finding cites a real `file:line`. |
+| [**time-bomb**](https://github.com/Terryc21/time-bomb) `v3.0.0` | Finds Swift code that passes every test and crashes weeks later on aged data: cascade deletes, cache expiry, trial paths, scheduled side effects. Every finding cites a real `file:line`. |
+| [**ui-enhancer**](https://github.com/Terryc21/ui-enhancer) `v4.0.0` | Screen-by-screen SwiftUI review across 14 domains, from a screenshot and the code behind it, with changes you approve one at a time. |
 | [**workflow-audit**](https://github.com/Terryc21/workflow-audit) `v3.0.0` ⭐52 | Traces what a user *trying to accomplish a task* actually experiences, screen by screen — catching dead ends, dismiss traps, and broken flows that no single-file check can see. |
 | [**bug-prospector**](https://github.com/Terryc21/bug-prospector) `v1.0.0` ⭐2 | Hunts for hidden bugs that pattern matchers miss: logic errors, broken assumptions, unhandled state transitions, and places where code quietly drifts from its intent. |
 | [**bug-echo**](https://github.com/Terryc21/bug-echo) `v1.1.1` | After you fix a bug, finds and rates *other instances of the same pattern* — because the one you just fixed is rarely the only one. |
@@ -35,12 +36,12 @@ Pattern-based linters (SwiftLint and friends) check each file against a rule cat
 Each skill installs independently. Add its marketplace, then install:
 
 ```bash
-# Example: radar-suite
-/plugin marketplace add Terryc21/radar-suite
-/plugin install radar-suite
+# Example: workflow-audit
+/plugin marketplace add Terryc21/workflow-audit
+/plugin install workflow-audit@workflow-audit
 ```
 
-Swap `radar-suite` for any skill above (`workflow-audit`, `prompter`, `unforget`, etc.). Several are also under review for the [official community marketplace](https://github.com/anthropics/claude-plugins-community) — once approved, they'll install as `<name>@claude-community`.
+Swap `workflow-audit` for any skill above (`time-bomb`, `prompter`, `unforget`, etc.). Several are also under review for the [official community marketplace](https://github.com/anthropics/claude-plugins-community) — once approved, they'll install as `<name>@claude-community`.
 
 ---
 
