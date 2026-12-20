@@ -1,6 +1,6 @@
 # Terry Nyberg
 
-I build [**Stuffolio**](https://stuffolio.app), a Universal iOS/iPadOS/macOS app, under Coffee & Code LLC. The open-source **Claude Code skills** below have come out of shipping it — each solving a real problem I hit taking a 600-file Swift app through App Store review. Free and open source.
+I build [**Stuffolio**](https://stuffolio.app), a Universal iOS/iPadOS/macOS app, under Dark Roast Coding LLC. The open-source **Claude Code skills** below have come out of shipping it — each solving a real problem I hit taking a 600-file Swift app through App Store review. Free and open source.
 
 ---
 
