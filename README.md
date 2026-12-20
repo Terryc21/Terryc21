@@ -1,5 +1,10 @@
 # Terry Nyberg
 
+<a href="https://darkroastcoding.com/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/dark-roast-coding-logo-dark.png">
+  <img src=".github/assets/dark-roast-coding-logo-light.png" width="120" alt="Dark Roast Coding logo">
+</picture></a>
+
 I build [**Stuffolio**](https://stuffolio.app), a Universal iOS/iPadOS/macOS app, under Dark Roast Coding LLC. The open-source **Claude Code skills** below have come out of shipping it — each solving a real problem I hit taking a 600-file Swift app through App Store review. Free and open source.
 
 ---
